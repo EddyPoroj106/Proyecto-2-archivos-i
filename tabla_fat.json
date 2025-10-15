@@ -1,0 +1,20 @@
+[
+    {
+        "nombre": "Contenido de prueba",
+        "ruta_bloque_inicial": "bloques/bloque_20251015030725335414.json",
+        "en_papelera": false,
+        "total_caracteres": 9,
+        "fecha_creacion": "2025-10-15T03:07:25.336730",
+        "fecha_modificacion": "2025-10-15T03:07:25.336730",
+        "fecha_eliminacion": null,
+        "owner": "admin",
+        "permisos": {
+            "lectura": [
+                "admin"
+            ],
+            "escritura": [
+                "admin"
+            ]
+        }
+    }
+]
